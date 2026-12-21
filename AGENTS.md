@@ -1,0 +1,1 @@
+On every task, keep milestone updates to one line (agent · step · tokens since last update → result). End with a final token total (showing cached vs. uncached tokens and cost if exposed by the harness) and flag any estimates or missing data.
